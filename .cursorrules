@@ -1,0 +1,6 @@
+# Rabina Portfolio — Agent Rules
+
+- Always write strict TypeScript (never use `any`).
+- Follow SOLID principles and clean LLD patterns (Command, Strategy, Singleton).
+- Keep business logic (`src/core`) completely decoupled from React UI (`src/components`).
+- Design aesthetic: Dark cyberpunk bento-grid (`#09090b` background, `#121215` cards, `#27272a` borders, `#34d399` emerald/mint accents).
