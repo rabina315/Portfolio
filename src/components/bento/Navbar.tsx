@@ -70,12 +70,6 @@ export function Navbar() {
               work
             </Link>
             <Link
-              href="/tools/auditor"
-              className="cursor-pointer rounded-lg px-1 py-1.5 font-mono text-[10px] text-emerald-400/90 hover:text-emerald-300 transition-colors hover:bg-emerald-500/10 sm:px-2.5 sm:text-xs font-semibold"
-            >
-              auditor
-            </Link>
-            <Link
               href="/blog"
               className="cursor-pointer rounded-lg px-1 py-1.5 font-mono text-[10px] text-zinc-400 transition-colors hover:bg-zinc-800/60 hover:text-zinc-100 sm:px-2.5 sm:text-xs"
             >
