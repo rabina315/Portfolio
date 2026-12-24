@@ -60,11 +60,6 @@ function bannerAccentClass(category: Project["category"]): string {
   }
 }
 
-function withBasePath(url: string): string {
-  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
-  return url.startsWith("/") ? `${basePath}${url}` : url;
-}
-
 export function Projects() {
   const [activeKey, setActiveKey] = useState<ProjectFilterKey>("all");
   const [expandedTitle, setExpandedTitle] = useState<string | null>(null);
@@ -170,9 +165,6 @@ export function Projects() {
           <AnimatePresence mode="popLayout">
             {visibleProjects.map((project, index) => {
               const isExpanded = expandedTitle === project.title;
-              const liveUrl = project.liveUrl
-                ? withBasePath(project.liveUrl)
-                : null;
 
               return (
                 <SpotlightCard key={project.title}><motion.article
@@ -210,9 +202,9 @@ export function Projects() {
                         {categoryLabel(project.category)}
                       </span>
 
-                      {liveUrl && (
+                      {project.liveUrl && (
                         <a
-                          href={liveUrl}
+                          href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={(event) => event.stopPropagation()}
@@ -441,7 +433,7 @@ export function Projects() {
 
                   {selectedProject.liveUrl && (
                     <a
-                      href={withBasePath(selectedProject.liveUrl)}
+                      href={selectedProject.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-xl bg-[#34d399] px-4 py-2 font-mono text-xs font-semibold text-[#09090b] shadow-[0_0_20px_rgba(52,211,153,0.3)] transition-all hover:bg-emerald-300"
