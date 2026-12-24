@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## GitHub Pages
+
+Pushing to `main` builds and deploys a static export to
+<https://rabina315.github.io/Portfolio/>. The workflow temporarily omits the
+Next.js API route handlers because GitHub Pages cannot run server endpoints.
+The portfolio pages and client-side tools are exported, but server-backed chat
+and URL-audit requests require the Vercel deployment.

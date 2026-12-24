@@ -203,7 +203,7 @@ export function HeroBento() {
               <div className="p-[2.5px] rounded-full bg-gradient-to-tr from-[#34d399] via-cyan-400 to-fuchsia-500 shadow-[0_0_30px_rgba(52,211,153,0.3)]">
                 <div className="relative h-36 w-36 sm:h-52 sm:w-52 rounded-full bg-[#09090b] flex items-center justify-center overflow-hidden border border-zinc-900">
                   <Image
-                    src="/profile.jpeg"
+                    src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/profile.jpeg`}
                     alt="Rabina Dahal"
                     fill
                     sizes="(max-width: 640px) 144px, 208px"
